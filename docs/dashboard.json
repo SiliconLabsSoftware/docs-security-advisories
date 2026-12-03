@@ -4845,6 +4845,36 @@
     "cve_url": null
   },
   {
+    "advisory": "A-00000594",
+    "release_date": "2026-12-03",
+    "flags": "Z-Wave",
+    "title": "Insufficient validation of Z-Wave SUC node ID notifications",
+    "cvss_severity": "Medium",
+    "cvss_string": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+    "cvss_url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+    "product": "Z-Wave SDK",
+    "version": "8.1.1 and earlier",
+    "main_sdk": "SiSDK",
+    "main_sdk_impacted_version": "2026.6.1 and earlier",
+    "cve": "CVE-2026-111268",
+    "cve_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111268"
+  },
+  {
+    "advisory": "A-00000594",
+    "release_date": "2026-12-03",
+    "flags": "Z-Wave",
+    "title": "Insufficient validation of Z-Wave SUC node ID notifications",
+    "cvss_severity": "Medium",
+    "cvss_string": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+    "cvss_url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+    "product": "Z-Wave SDK (700 series)",
+    "version": "7.21.8 and earlier",
+    "main_sdk": "GSDK",
+    "main_sdk_impacted_version": "4.5.1 and earlier",
+    "cve": "CVE-2026-111268",
+    "cve_url": null
+  },
+  {
     "advisory": "A-00000595",
     "release_date": "2026-10-02",
     "flags": "Other",
@@ -4858,5 +4888,20 @@
     "main_sdk_impacted_version": "-",
     "cve": "CVE-2026-112767",
     "cve_url": "https://nvd.nist.gov/vuln/detail/cve-2026-112767"
+  },
+  {
+    "advisory": "A-80000088",
+    "release_date": "2026-12-03",
+    "flags": "OpenThread",
+    "title": "Use of OpenThread key mode 0 outside of commissioning window leads to assert",
+    "cvss_severity": "Medium",
+    "cvss_string": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+    "cvss_url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+    "product": "OpenThread",
+    "version": "3.0.2 and earlier",
+    "main_sdk": "SiSDK",
+    "main_sdk_impacted_version": "2025.12.3 and earlier",
+    "cve": "CVE-2026-125286",
+    "cve_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125286"
   }
 ]
