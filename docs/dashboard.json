@@ -4872,7 +4872,7 @@
     "main_sdk": "GSDK",
     "main_sdk_impacted_version": "4.5.1 and earlier",
     "cve": "CVE-2026-111268",
-    "cve_url": null
+    "cve_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111268"
   },
   {
     "advisory": "A-00000595",
